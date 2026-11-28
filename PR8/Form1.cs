@@ -11,6 +11,7 @@ namespace PR8
         public Form1()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
             DoubleBuffered = true;
             UpdateStatus();
         }
